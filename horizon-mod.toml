@@ -1,0 +1,10 @@
+id = "my_string_duper"
+name = "My String Duper"
+version = "2.0.0"
+description = "A tripwire with water under it, a powered lever over an open trapdoor: 4 strings a second."
+authors = ["Me"]
+license = "CC0-1.0"
+api = "0.3"
+side = "server"
+capabilities = ["players", "world", "server-commands", "storage"]
+minecraft = "26.3"
